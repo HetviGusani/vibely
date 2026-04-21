@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "853841975905",
+    "project_id": "vybely-chat-app",
+    "storage_bucket": "vybely-chat-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:853841975905:android:afa96c6db07800a54ae820",
+        "android_client_info": {
+          "package_name": "com.example.vibely"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "853841975905-m3vfuns7avjnvpeing9iaq8evaqvqiuj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.vibely",
+            "certificate_hash": "8659629f1a84a23ab2ada228eb0fcf1ab5c139fd"
+          }
+        },
+        {
+          "client_id": "853841975905-686n2rek1d5p3j8en857ti0h9p2s1tk7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGiBMc1X-nj94L2fCnwCeMHxCcZrcLuLs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "853841975905-686n2rek1d5p3j8en857ti0h9p2s1tk7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "853841975905-59ep0bhvs0d9ddp4n7opt8kp6j29uoid.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.vibely"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
